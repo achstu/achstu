@@ -35,7 +35,7 @@ function win() {
   document.getElementById("reward").hidden = false;
 
   new QRCode(document.getElementById("qrcode"), {
-    text: "https://achstu.xyz/",
+    text: "https://youtube.com/shorts/QeYjFrt1BRg",
     width: 200,
     height: 200,
     correctLevel: QRCode.CorrectLevel.M,
