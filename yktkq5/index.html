@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pl">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Kropki i kreski</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 16px;
+      text-align: center;
+    }
+
+    main {
+      max-width: 36rem;
+      margin: 0 auto;
+    }
+
+    ul {
+      display: inline-block;
+      text-align: left;
+    }
+
+    svg {
+      display: block;
+      width: min(100%, 440px);
+      margin: 1rem auto;
+      touch-action: manipulation;
+    }
+
+    .edge {
+      stroke: #e4e4e4;
+      stroke-width: 8;
+      stroke-linecap: round;
+    }
+
+    .hit {
+      stroke: transparent;
+      stroke-width: 30;
+      cursor: pointer;
+    }
+
+    g:hover .edge.free {
+      stroke: #aaa;
+    }
+
+    #reward {
+      overflow-wrap: anywhere;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>Kropki i kreski</h1>
+
+    <h2>Zasady</h2>
+    <ul>
+      <li>Gracze na zmianę rysują kreskę między sąsiednimi kropkami.</li>
+      <li>Gracz, który domknie czwarty bok <strong>jednostkowego</strong> kwadratu, zdobywa punkt i <strong>ma dodatkowy
+          ruch</strong>.
+      </li>
+      <li>Gra kończy się, gdy któryś gracz nie może wykonać ruchu.</li>
+      <li>Wygrywa gracz, który ma na koniec więcej punktów.</li>
+    </ul>
+
+    <h2>Gra</h2>
+    <p id="status" aria-live="polite"></p>
+    <svg id="board" viewBox="0 0 440 440"></svg>
+    <p><button id="new">Nowa gra</button></p>
+
+    <div id="reward" hidden>
+      <p>
+        Wpisz <strong>CC 463 180 891 NZ</strong><br>
+        na stronie <a href="https://www.nzpost.co.nz/tools/tracking"
+          rel="noopener noreferrer">https://www.nzpost.co.nz/tools/tracking</a>.
+      </p>
+    </div>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+
+</html>
